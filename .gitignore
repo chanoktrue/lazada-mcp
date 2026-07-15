@@ -1,0 +1,31 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python environments and generated files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs and local runtime data
+*.log
+logs/
+
+# macOS / IDE files
+.DS_Store
+.idea/
+.vscode/
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build/package output
+dist/
+build/
+*.egg-info/
